@@ -1,0 +1,464 @@
+Igors\OzonParseTest\model\ozon\OzonProduct Object
+(
+    [id] => b28f0c12-602b-4220-a82d-2712e8fe8a2d
+    [sku] => mock-product-sku
+    [title] => Фильтр масляный MANN-FILTER W 712/95 (W71295)
+    [category] => Igors\OzonParseTest\model\ozon\OzonCategory Object
+        (
+            [links] => Array
+                (
+                    [0] => Igors\OzonParseTest\model\LinkRef Object
+                        (
+                            [link] => /category/avtotovary-8500/
+                            [title] => Автотовары
+                        )
+
+                    [1] => Igors\OzonParseTest\model\LinkRef Object
+                        (
+                            [link] => /category/avtozapchasti-8678/
+                            [title] => Запчасти для легковых авто
+                        )
+
+                    [2] => Igors\OzonParseTest\model\LinkRef Object
+                        (
+                            [link] => /category/dvigatel-8814/
+                            [title] => Двигатель
+                        )
+
+                    [3] => Igors\OzonParseTest\model\LinkRef Object
+                        (
+                            [link] => /category/sistemy-smazki-dlya-dvigateley-1684/
+                            [title] => Система смазки
+                        )
+
+                    [4] => Igors\OzonParseTest\model\LinkRef Object
+                        (
+                            [link] => /category/maslyanye-filtry-8707/
+                            [title] => Масляные фильтры
+                        )
+
+                    [5] => Igors\OzonParseTest\model\LinkRef Object
+                        (
+                            [link] => /category/maslyanye-filtry-8707/mann-filter-140678274/
+                            [title] => MANN FILTER
+                        )
+
+                )
+
+        )
+
+    [type] => Фильтр масляный
+    [country] => Германия
+    [partNoOrArticleNumber] => W71295
+    [countryManufacturer] => Германия
+    [imageRefs] => Array
+        (
+            [0] => Igors\OzonParseTest\model\ImageRef Object
+                (
+                    [id] => b28f0c12-602b-4220-a82d-2712e8fe8a2d
+                    [sourceUrl] => https://ir-8.ozone.ru/s3/multimedia-1-9/wc100/6970615785.jpg
+                    [notes] => 
+                )
+
+            [1] => Igors\OzonParseTest\model\ImageRef Object
+                (
+                    [id] => b28f0c12-602b-4220-a82d-2712e8fe8a2d
+                    [sourceUrl] => https://ir-8.ozone.ru/s3/multimedia-1-1/wc100/6970615705.jpg
+                    [notes] => 
+                )
+
+            [2] => Igors\OzonParseTest\model\ImageRef Object
+                (
+                    [id] => b28f0c12-602b-4220-a82d-2712e8fe8a2d
+                    [sourceUrl] => https://ir-8.ozone.ru/s3/multimedia-z/wc100/6236152187.jpg
+                    [notes] => 
+                )
+
+            [3] => Igors\OzonParseTest\model\ImageRef Object
+                (
+                    [id] => b28f0c12-602b-4220-a82d-2712e8fe8a2d
+                    [sourceUrl] => https://ir-8.ozone.ru/s3/video/cover/wc150/01GBHVHZ7BRYWY50A4M7QYAFA0.jpg
+                    [notes] => 
+                )
+
+        )
+
+    [descriptions] => Array
+        (
+            [0] => Igors\OzonParseTest\model\ozon\OzonDescription Object
+                (
+                    [title] => Масляные фильтры MANN-FILTER
+                    [textContent] => Array
+                        (
+                            [0] => MANN-FILTER имеет более 70 лет опыта в проектировании и разработке фильтров, которые отвечают постоянно меняющимся требованиям двигателей всех типов транспортных средств. Наши автомобильные масляные фильтры удаляют остатки и примеси, обеспечивая циркуляцию чистого масла внутри двигателя. Мы разрабатываем фильтры, которые отлично сочетаются с самыми лучшими высококачественными маслами и способны справляться с новейшими технологическими задачами.
+                            [1] => 
+                        )
+
+                )
+
+            [1] => Igors\OzonParseTest\model\ozon\OzonDescription Object
+                (
+                    [title] => Откройте для себя преимущества фильтра MANN-FILTER:
+                    [imgSrc] => https://ir.ozone.ru/s3/multimedia-1-j/6980432995.jpg
+                    [imgSrcMobile] => https://ir.ozone.ru/s3/multimedia-1-j/6980432995.jpg
+                    [textContent] => Array
+                        (
+                            [0] =>  •	Долговечность – Обеспечивает максимальную производительность двигателя.
+                            [1] => •	Защита – Защищает детали двигателя от износа.
+                            [2] => •	Надёжность – Гарантирует отличную работу вашего двигателя даже при низких температурах.
+                            [3] => 
+                        )
+
+                )
+
+            [2] => Igors\OzonParseTest\model\ozon\OzonDescription Object
+                (
+                    [title] => Фильтр применяется в автомобилях:
+                    [textContent] => Array
+                        (
+                            [0] => AUDI A1 Hatchback (8X1, 8XK) (год выпуска 05.2010 - 10.2018)          
+                            [1] => AUDI A1 Sportback (8XA, 8XK) (год выпуска 09.2011 - 10.2018)          
+                            [2] => AUDI Q3 (8UB, 8UG) (год выпуска 06.2011 - ...)          
+                            [3] => AUDI A3 Hatchback (8V1, 8VK) (год выпуска 04.2012 - 10.2020)          
+                            [4] => AUDI A3 Sportback (8VA, 8VF) (год выпуска 09.2012 - ...)          
+                            [5] => AUDI A3 Saloon (8VS, 8VM) (год выпуска 05.2013 - ...)          
+                            [6] => AUDI A3 Convertible (8V7, 8VE) (год выпуска 10.2013 - ...)          
+                            [7] => AUDI A4 B9 Saloon (8W2, 8WC) (год выпуска 05.2015 - ...)          
+                            [8] => AUDI A4 B9 Avant (8W5, 8WD) (год выпуска 08.2015 - ...)          
+                            [9] => AUDI Q2 (GAB) (год выпуска 06.2016 - ...)          
+                            [10] => AUDI A5 B9 Coupe (F53) (год выпуска 06.2016 - ...)          
+                            [11] => AUDI A5 B9 Sportback (F5A) (год выпуска 09.2016 - ...)          
+                            [12] => AUDI A1 Sportback (GBA) (год выпуска 07.2018 - ...)          
+                            [13] => AUDI Q3 (F3B) (год выпуска 07.2018 - ...)          
+                            [14] => AUDI A1 Citycarver (GBH) (год выпуска 07.2019 - ...)          
+                            [15] => AUDI Q3 Sportback (F3N) (год выпуска 06.2019 - ...)          
+                            [16] => AUDI A3 Sportback (8YA) (год выпуска 03.2020 - ...)          
+                            [17] => AUDI A3 Saloon (8YS) (год выпуска 03.2020 - ...)          
+                            [18] => CUPRA Formentor SUV (год выпуска 07.2020 - ...)          
+                            [19] => CUPRA Leon (KL1) (год выпуска 10.2020 - ...)          
+                            [20] => FORD Tourneo Connect / Grand Tourneo Connect MPV (год выпуска 02.2022 - ...)          
+                            [21] => SEAT Ibiza IV Hatchback (6J5, 6P1) (год выпуска 03.2008 - 12.2017)          
+                            [22] => SEAT Ibiza IV Sportcoupe (6J, 6P) (год выпуска 07.2008 - 12.2018)          
+                            [23] => SEAT Ibiza IV ST (6J8, 6P8) (год выпуска 03.2010 - 07.2016)          
+                            [24] => SEAT Alhambra II (710, 711) (год выпуска 06.2010 - ...)          
+                            [25] => SEAT Mii (KF1) (год выпуска 10.2011 - ...)          
+                            [26] => SEAT Leon III Hatchback (5F1) (год выпуска 09.2012 - ...)          
+                            [27] => SEAT Toledo IV Hatchback (KG3) (год выпуска 07.2012 - 04.2019)          
+                            [28] => SEAT Leon III SC (5F5) (год выпуска 01.2013 - ...)          
+                            [29] => SEAT Leon III ST (5F8) (год выпуска 08.2013 - ...)          
+                            [30] => SEAT Ateca (KH7) (год выпуска 04.2016 - ...)          
+                            [31] => SEAT Ibiza V (KJ1) (год выпуска 01.2017 - ...)          
+                            [32] => SEAT Arona (KJ7) (год выпуска 07.2017 - ...)          
+                            [33] => SEAT Leon ST Box Body / Estate (5F8) (год выпуска 01.2013 - ...)          
+                            [34] => SEAT Leon Box Body / Hatchback (5F1) (год выпуска 09.2012 - ...)          
+                            [35] => SEAT Tarraco (KN2_) (год выпуска 09.2018 - ...)          
+                            [36] => SEAT Leon IV (KL1) (год выпуска 11.2019 - ...)          
+                            [37] => SEAT Leon IV Sportstourer (KL8) (год выпуска 03.2020 - ...)          
+                            [38] => SKODA Yeti (5L) (год выпуска 05.2009 - 12.2017)          
+                            [39] => SKODA Citigo Hatchback (год выпуска 10.2011 - ...)          
+                            [40] => SKODA Rapid Hatchback (NH3) (год выпуска 07.2012 - ...)          
+                            [41] => SKODA Octavia III Hatchback (5E3, NL3, NR3) (год выпуска 11.2012 - ...)          
+                            [42] => SKODA Octavia III Combi (5E5) (год выпуска 11.2012 - ...)          
+                            [43] => SKODA Rapid Spaceback (NH1) (год выпуска 07.2012 - ...)          
+                            [44] => SKODA Fabia III Hatchback (NJ3) (год выпуска 08.2014 - ...)          
+                            [45] => SKODA Fabia III Estate (NJ5) (год выпуска 10.2014 - ...)          
+                            [46] => SKODA Superb III Hatchback (3V3) (год выпуска 03.2015 - ...)          
+                            [47] => SKODA Superb III Estate (3V5) (год выпуска 03.2015 - ...)          
+                            [48] => SKODA Kodiaq (NS7) (год выпуска 10.2016 - ...)          
+                            [49] => SKODA Karoq Off-Road (NU7) (год выпуска 07.2017 - ...)          
+                            [50] => SKODA Scala Hatchback (год выпуска 02.2019 - ...)          
+                            [51] => SKODA Kamiq (NW4) (год выпуска 07.2019 - ...)          
+                            [52] => SKODA Octavia IV Combi (NX5) (год выпуска 11.2019 - ...)          
+                            [53] => SKODA Octavia IV Saloon (NX3) (год выпуска 01.2020 - ...)          
+                            [54] => SKODA Fabia IV Hatchback (PJ3) (год выпуска 06.2021 - ...)          
+                            [55] => Volkswagen Tiguan I (5N) (год выпуска 09.2007 - 07.2018)          
+                            [56] => Volkswagen Scirocco III (137, 138) (год выпуска 05.2008 - 11.2017)          
+                            [57] => Volkswagen Polo V Hatchback (6R1, 6C1) (год выпуска 06.2009 - ...)          
+                            [58] => Volkswagen Sharan II (7N1, 7N2) (год выпуска 05.2010 - ...)          
+                            [59] => Volkswagen Jetta Mk6 (162, 163, AV3, AV2) (год выпуска 04.2010 - ...)          
+                            [60] => Volkswagen Golf VI Convertible (517) (год выпуска 03.2011 - 05.2016)          
+                            [61] => Volkswagen Voyage (5U4) (год выпуска 07.2008 - ...)          
+                            [62] => Volkswagen Beetle Hatchback (5C1, 5C2) (год выпуска 04.2011 - 07.2019)          
+                            [63] => Volkswagen up! Hatchback (121, 122, BL1, BL2) (год выпуска 08.2011 - ...)          
+                            [64] => Volkswagen Polo V Saloon (602, 604, 612, 614) (год выпуска 05.2009 - ...)          
+                            [65] => Volkswagen CC (358) (год выпуска 11.2011 - 12.2016)          
+                            [66] => Volkswagen Golf VII Hatchback (5G1, BQ1, BE1, BE2) (год выпуска 08.2012 - ...)          
+                            [67] => Volkswagen Beetle Convertible (5C7, 5C8) (год выпуска 12.2011 - 07.2019)          
+                            [68] => Volkswagen Golf VII Variant (BA5, BV5) (год выпуска 04.2013 - ...)          
+                            [69] => Volkswagen Golf Sportsvan (AM1, AN1) (год выпуска 02.2014 - ...)          
+                            [70] => Volkswagen Passat B8 Saloon (3G2, CB2) (год выпуска 08.2014 - ...)          
+                            [71] => Volkswagen Passat B8 Variant (3G5, CB5) (год выпуска 08.2014 - ...)          
+                            [72] => Volkswagen Touran II (5T1) (год выпуска 05.2015 - ...)          
+                            [73] => Volkswagen Caddy IV Kombi (SAB, SAJ) (год выпуска 05.2015 - ...)          
+                            [74] => Volkswagen Caddy IV Van (SAA, SAH) (год выпуска 05.2015 - ...)          
+                            [75] => Volkswagen Passat B8 Alltrack (3G5, CB5) (год выпуска 05.2015 - ...)          
+                            [76] => Volkswagen Caddy Alltrack IV Kombi (SAB) (год выпуска 05.2015 - ...)          
+                            [77] => Volkswagen Caddy Alltrack IV Van (SAA) (год выпуска 05.2015 - ...)          
+                            [78] => Volkswagen Tiguan II (AD1) (год выпуска 01.2016 - ...)          
+                            [79] => Volkswagen load up! Van (121, 122, BL1, BL2) (год выпуска 12.2014 - ...)          
+                            [80] => Volkswagen Arteon (3H7) (год выпуска 04.2017 - ...)          
+                            [81] => Volkswagen Tiguan Allspace (BW2) (год выпуска 03.2017 - ...)          
+                            [82] => Volkswagen Polo VI (AW1, BZ1) (год выпуска 06.2017 - ...)          
+                            [83] => Volkswagen T-Roc (A11) (год выпуска 11.2017 - ...)          
+                            [84] => Volkswagen T-Cross (C11_) (год выпуска 12.2018 - ...)          
+                            [85] => Volkswagen Jetta Mk7 Saloon (BU3) (год выпуска 12.2017 - ...)          
+                            [86] => Volkswagen Golf VIII Hatchback (CD1) (год выпуска 07.2019 - ...)          
+                            [87] => Volkswagen T-Roc Convertible (AC7) (год выпуска 12.2019 - ...)          
+                            [88] => Volkswagen Arteon Shooting Brake (3H9) (год выпуска 09.2020 - ...)          
+                            [89] => Volkswagen Golf VIII Variant (год выпуска 08.2020 - ...)          
+                            [90] => Volkswagen Caddy V Kombi (SBB, SBJ) (год выпуска 09.2020 - ...)          
+                            [91] => Volkswagen Caddy V Van (SBA, SBH) (год выпуска 09.2020 - ...)          
+                            [92] => Volkswagen Taos (CL1) (год выпуска 07.2020 - ...)          
+                            [93] => Volkswagen Taigo (CS1) (год выпуска 09.2021 - ...)          
+                            [94] => Volkswagen Multivan T7 (STM, STN) (год выпуска 08.2021 - ...)          
+                            [95] => Volkswagen Caddy V California (SBB, SBJ) (год выпуска 09.2020 - ...)          
+                        )
+
+                )
+
+            [3] => Igors\OzonParseTest\model\ozon\OzonDescriptionCharacteristic Object
+                (
+                    [title] => OEM-номер
+                    [content] => 04E115561H; 04E115561T; 1020028; 04E115561S; 04E115561; 04E115561B; 04E115561D
+                )
+
+            [4] => Igors\OzonParseTest\model\ozon\OzonDescriptionCharacteristic Object
+                (
+                    [title] => Альтернативные артикулы товара
+                    [content] => W 712/95
+                )
+
+            [5] => Igors\OzonParseTest\model\ozon\OzonDescriptionCharacteristic Object
+                (
+                    [title] => Комплектация
+                    [content] => Фильтр масляный MANN W71295 - 1 штука.
+                )
+
+        )
+
+    [characteristics] => Array
+        (
+            [0] => Igors\OzonParseTest\model\ozon\OzonCharacteristic Object
+                (
+                    [categoryTitle] => Размеры
+                    [shorts] => Array
+                        (
+                            [0] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShort Object
+                                (
+                                    [name] => Высота, мм
+                                    [values] => Array
+                                        (
+                                            [0] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShortValue Object
+                                                (
+                                                    [text] => 79
+                                                )
+
+                                        )
+
+                                )
+
+                            [1] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShort Object
+                                (
+                                    [name] => Длина, мм
+                                    [values] => Array
+                                        (
+                                            [0] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShortValue Object
+                                                (
+                                                    [text] => 79
+                                                )
+
+                                        )
+
+                                )
+
+                            [2] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShort Object
+                                (
+                                    [name] => Диаметр, мм
+                                    [values] => Array
+                                        (
+                                            [0] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShortValue Object
+                                                (
+                                                    [text] => 76
+                                                )
+
+                                        )
+
+                                )
+
+                        )
+
+                )
+
+            [1] => Igors\OzonParseTest\model\ozon\OzonCharacteristic Object
+                (
+                    [categoryTitle] => Общие
+                    [shorts] => Array
+                        (
+                            [0] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShort Object
+                                (
+                                    [name] => Тип
+                                    [values] => Array
+                                        (
+                                            [0] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShortValue Object
+                                                (
+                                                    [text] => Фильтр масляный
+                                                )
+
+                                        )
+
+                                )
+
+                            [1] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShort Object
+                                (
+                                    [name] => Партномер (артикул производителя)
+                                    [values] => Array
+                                        (
+                                            [0] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShortValue Object
+                                                (
+                                                    [text] => W71295
+                                                )
+
+                                        )
+
+                                )
+
+                            [2] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShort Object
+                                (
+                                    [name] => Исполнение фильтра
+                                    [values] => Array
+                                        (
+                                            [0] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShortValue Object
+                                                (
+                                                    [text] => Накручиваемый фильтр
+                                                )
+
+                                        )
+
+                                )
+
+                            [3] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShort Object
+                                (
+                                    [name] => Форма
+                                    [values] => Array
+                                        (
+                                            [0] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShortValue Object
+                                                (
+                                                    [text] => Цилиндр
+                                                )
+
+                                        )
+
+                                )
+
+                            [4] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShort Object
+                                (
+                                    [name] => Корпус фильтра
+                                    [values] => Array
+                                        (
+                                            [0] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShortValue Object
+                                                (
+                                                    [text] => Есть
+                                                )
+
+                                        )
+
+                                )
+
+                            [5] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShort Object
+                                (
+                                    [name] => Материал
+                                    [values] => Array
+                                        (
+                                            [0] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShortValue Object
+                                                (
+                                                    [text] => Металл
+                                                    [link] => /category/filtr-maslyanyy-metallicheskiy/
+                                                )
+
+                                        )
+
+                                )
+
+                        )
+
+                )
+
+            [2] => Igors\OzonParseTest\model\ozon\OzonCharacteristic Object
+                (
+                    [categoryTitle] => Дополнительные
+                    [shorts] => Array
+                        (
+                            [0] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShort Object
+                                (
+                                    [name] => Артикул
+                                    [values] => Array
+                                        (
+                                            [0] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShortValue Object
+                                                (
+                                                    [text] => 898384900
+                                                )
+
+                                        )
+
+                                )
+
+                            [1] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShort Object
+                                (
+                                    [name] => Единиц в одном товаре
+                                    [values] => Array
+                                        (
+                                            [0] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShortValue Object
+                                                (
+                                                    [text] => 1
+                                                )
+
+                                        )
+
+                                )
+
+                            [2] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShort Object
+                                (
+                                    [name] => Страна-изготовитель
+                                    [values] => Array
+                                        (
+                                            [0] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShortValue Object
+                                                (
+                                                    [text] => Германия
+                                                )
+
+                                        )
+
+                                )
+
+                            [3] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShort Object
+                                (
+                                    [name] => Вид техники
+                                    [values] => Array
+                                        (
+                                            [0] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShortValue Object
+                                                (
+                                                    [text] => Легковые автомобили
+                                                    [link] => /category/maslyanye-filtry-dlya-legkovyh-avtomobiley/
+                                                )
+
+                                            [1] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShortValue Object
+                                                (
+                                                    [text] => Коммерческий транспорт
+                                                )
+
+                                            [2] => Igors\OzonParseTest\model\ozon\OzonCharacteristicShortValue Object
+                                                (
+                                                    [text] => Внедорожники
+                                                )
+
+                                        )
+
+                                )
+
+                        )
+
+                )
+
+        )
+
+)
